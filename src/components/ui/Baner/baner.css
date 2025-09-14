@@ -1,0 +1,45 @@
+.section{
+    background-color: #F4EFE9;
+    border-radius: 20px;
+    height: 300px;
+    display: flex;
+}
+
+.baner-img{
+    padding: 20px 0;
+}
+
+
+
+.baner-h1{
+    margin-left: 40px;
+    margin-top: 10px;
+    font-size: 40px;
+}
+
+.baner-h1 span{
+    color: #8BB43C;
+}
+
+.baner-btn{
+    margin-left: 40px;
+    width: 180px;
+    margin-top: 20px;
+    background-color: #A5D364;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 110px;
+    padding: 15px 0;
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+
+.baner-left{
+    margin-left: 27px;
+}
+
+.kermit{
+    margin-left: 200px;
+}

@@ -1,0 +1,32 @@
+.korzina-none {
+    display: flex;
+    justify-content: center;
+    max-width: 300px;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+.korzina-none img {
+    margin-left: 70px;
+}
+
+.korzina-none h1 {
+    font-size: 26px;
+    margin-top: 20px;
+}
+
+.korzina-none p {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 17px;
+}
+
+.korzina-none button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 15px;
+    background-color: #9DD458;
+    border: none;
+    border-radius: 18px;
+    color: #fff;
+}
